@@ -1,0 +1,10 @@
+=== Pipeline démarrée le 2026-07-02 09:37:47 ===
+[2026-07-02 09:37:47] [PIPELINE] Démarrage : ML Pipeline - Iris Classification
+[2026-07-02 09:37:47] [PIPELINE] Seuil de validation : 0.9
+[2026-07-02 09:37:49] [INSTALL] OK
+[2026-07-02 09:38:15] [TRAIN] OK
+[2026-07-02 09:38:18] [EVALUATE] OK
+[2026-07-02 09:38:18] [VALIDATE] OK — Accuracy = 1.00 >= seuil 0.9
+[2026-07-02 09:38:19] [DEPLOY] OK — Modèle copié vers production/model.joblib
+[2026-07-02 09:38:19] [EVALUATE] Accuracy = 1.00
+[2026-07-02 09:38:19] [PIPELINE] SUCCESS

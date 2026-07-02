@@ -1,0 +1,23 @@
+pipeline:
+  name: ML Pipeline - Iris Classification
+  threshold: 0.90
+
+  steps:
+    - name: INSTALL
+      command: pip install -r requirements.txt -q
+
+    - name: TRAIN
+      command: python train.py
+
+    - name: EVALUATE
+      command: python evaluate.py
+
+    - name: VALIDATE
+      type: validation
+      report: reports/report.txt
+      threshold: 0.90
+
+    - name: DEPLOY
+      type: deploy
+      source: model.joblib
+      destination: production/model.joblib
